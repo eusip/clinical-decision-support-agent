@@ -1,0 +1,65 @@
+[tool.poetry]
+name = "clinical-decision-support-agent"
+version = "0.1.0"
+description = "Clinical Decision Support Agent for NG12 Cancer Risk Assessment"
+authors = ["Ebenge Usip <ebenge.usip@gmail.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+# Core Framework
+fastapi = "^0.115.0"
+uvicorn = {extras = ["standard"], version = "^0.34.0"}
+python-multipart = "^0.0.20"
+
+# LLM Provider (OpenRouter)
+requests = "^2.32.0"
+
+# Vector Database
+chromadb = "^0.6.0"
+
+# PDF Processing
+pdfplumber = "^0.11.0"
+pandas = "^2.2.0"
+
+# Text Processing
+langchain-text-splitters = "^0.3.0"
+
+# UI
+gradio = "^5.13.0"
+
+# Configuration
+pydantic = "^2.10.0"
+pydantic-settings = "^2.7.0"
+python-dotenv = "^1.0.1"
+
+# Utilities
+numpy = "^1.26.0"
+tqdm = "^4.67.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-cov = "^5.0.0"
+black = "^24.0.0"
+ruff = "0.6.9"
+mypy = "^1.11.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 100
+target-version = ['py311']
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true

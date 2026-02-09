@@ -1,0 +1,232 @@
+[
+  {
+    "patient_id": "PT-101",
+    "risk_level": "Urgent Referral",
+    "reasoning": "The patient is 55 years old and presents with unexplained haemoptysis, which has been ongoing for 14 days. According to NICE NG12 guidelines, individuals aged 40 and over with unexplained haemoptysis should be referred using a suspected cancer pathway for lung cancer. The patient's age and the presence of this specific symptom directly meet the criteria for an urgent referral.",
+    "output": {
+      "assessment": "Urgent referral for suspected lung cancer due to unexplained haemoptysis in a 55-year-old patient.",
+      "citation": [
+        {
+          "source": "NG12 > Lung cancer > 1.1.1",
+          "page": 9,
+          "chunk_id": "ng12_0010_0001",
+          "excerpt": "1.1.1 Refer people using a suspected cancer pathway referral for lung cancer if they: \u2022 are aged 40 and over with unexplained haemoptysis."
+        },
+        {
+          "source": "NG12 > Recommendations by Symptom > Haemoptysis (unexplained), 40 and over",
+          "page": 43,
+          "chunk_id": "ng12_0043_0001",
+          "excerpt": "Haemoptysis (unexplained), 40 and over | Lung | Refer people using a suspected cancer pathway referral [1.1.1]"
+        }
+      ]
+    },
+    "confidence": 0.9
+  },
+  {
+    "patient_id": "PT-102",
+    "risk_level": "Routine",
+    "reasoning": "The patient is a 25-year-old female with a 5-day history of persistent cough and sore throat. According to the NG12 guidelines, there are no specific recommendations for urgent cancer referral or investigation for these symptoms in this age group and duration. While persistent cough can be a symptom of lung cancer, the guidelines typically specify age thresholds (e.g., 40 and over for chest X-ray for persistent or recurrent chest infection) or other red flag symptoms (e.g., hemoptysis, unexplained weight loss) which are not present here. Sore throat is also not listed as a standalone symptom warranting urgent cancer investigation in the provided excerpts. Therefore, routine care is appropriate.",
+    "output": {
+      "assessment": "Routine care for persistent cough and sore throat, as symptoms do not meet criteria for urgent cancer referral or investigation based on NG12 guidelines.",
+      "citation": [
+        {
+          "source": "NG12 > Recommendations by Symptom",
+          "page": 50,
+          "chunk_id": "ng12_0050_0334",
+          "excerpt": "Suspected cancer: recognition and referral (NG12)                           \n                                                                                  \n                                        ..."
+        },
+        {
+          "source": "NG12 > Recommendations by Symptom",
+          "page": 47,
+          "chunk_id": "ng12_0047_0308",
+          "excerpt": "Suspected cancer: recognition and referral (NG12)                           \n                                                                                  \n                                        ..."
+        },
+        {
+          "source": "NG12 > Recommendations by Site",
+          "page": 10,
+          "chunk_id": "ng12_0010_0032",
+          "excerpt": "Suspected cancer: recognition and referral (NG12)                           \n                                                                                  \n                                        ..."
+        }
+      ]
+    },
+    "confidence": 0.9
+  },
+  {
+    "patient_id": "PT-103",
+    "risk_level": "Urgent Investigation",
+    "reasoning": "The patient is a 45-year-old male with a persistent cough and shortness of breath for 28 days. While 'persistent cough' itself isn't explicitly listed as a direct urgent referral criterion for lung cancer in the provided excerpts, the guideline states to 'Consider an urgent chest X-ray (to be done within 2 weeks) to assess for lung cancer in people aged 40 and over with any of the following: \u2022 persistent or recurrent chest infection'. A persistent cough could be indicative of a persistent chest infection, especially given the duration. Therefore, an urgent chest X-ray is the appropriate next step to investigate for lung cancer before considering a suspected cancer pathway referral. Shortness of breath, while a concerning symptom, is not a standalone urgent referral criterion for lung cancer in the provided context without further associated features or findings.",
+    "output": {
+      "assessment": "Urgent chest X-ray for suspected lung cancer due to persistent cough and shortness of breath in a 45-year-old ex-smoker.",
+      "citation": [
+        {
+          "source": "NG12 > Recommendations by Site > Lung cancer",
+          "page": 10,
+          "chunk_id": "ng12_0010_0001",
+          "excerpt": "1.1.3 Consider an urgent chest X-ray (to be done within 2 weeks) to assess for lung cancer in people aged 40 and over with any of the following: \u2022 persistent or recurrent chest infection"
+        }
+      ]
+    },
+    "confidence": 0.7
+  },
+  {
+    "patient_id": "PT-104",
+    "risk_level": "Urgent Referral",
+    "reasoning": "The patient presents with dysphagia, which is a direct red flag symptom for oesophageal cancer according to NG12 guidelines. The guidelines state that individuals with dysphagia, regardless of age, should be referred using a suspected cancer pathway. The patient's age (35) does not preclude an urgent referral for this symptom, as dysphagia itself is a sufficient criterion.",
+    "output": {
+      "assessment": "Urgent referral for suspected oesophageal cancer due to dysphagia.",
+      "citation": [
+        {
+          "source": "NG12 > Recommendations by Site > Oesophageal cancer",
+          "page": 11,
+          "chunk_id": "ng12_0010_0001",
+          "excerpt": "Refer people using a suspected cancer pathway referral for oesophageal cancer if they: \u2022 have dysphagia"
+        },
+        {
+          "source": "NG12 > Recommendations by Symptom > Dysphagia",
+          "page": 41,
+          "chunk_id": "ng12_0030_0001",
+          "excerpt": "Dysphagia Symptom and specific Possible cancer Recommendation features Oesophageal or Refer using a suspected cancer pathway"
+        }
+      ]
+    },
+    "confidence": 0.9
+  },
+  {
+    "patient_id": "PT-105",
+    "risk_level": "Urgent Referral",
+    "reasoning": "The patient is a 65-year-old male presenting with iron-deficiency anaemia. According to NG12 guidelines, iron-deficiency anaemia in adults warrants consideration for a suspected cancer pathway referral for colorectal cancer. The patient's age and the presence of this red flag symptom, even without other specific gastrointestinal symptoms, are sufficient to trigger an urgent referral.",
+    "output": {
+      "assessment": "Urgent referral for suspected colorectal cancer due to unexplained iron-deficiency anaemia in a patient aged 65.",
+      "citation": [
+        {
+          "source": "NG12 > Recommendations by Symptom > Iron-deficiency anaemia",
+          "page": 40,
+          "chunk_id": "ng12_0040_0001",
+          "excerpt": "Iron-deficiency anaemia\n\nConsider a suspected cancer pathway referral for colorectal cancer in adults with iron-deficiency anaemia."
+        }
+      ]
+    },
+    "confidence": 0.7
+  },
+  {
+    "patient_id": "PT-106",
+    "risk_level": "Routine",
+    "reasoning": "The patient is an 18-year-old female presenting with fatigue for 30 days. The provided NG12 guidelines do not list fatigue as a standalone symptom warranting urgent referral or investigation for suspected cancer in this age group. While some cancers can present with fatigue, the guidelines focus on more specific 'red flag' symptoms or combinations of symptoms for urgent pathways. Without additional concerning symptoms, the patient does not meet the criteria for an urgent referral or urgent investigation based on the provided excerpts.",
+    "output": {
+      "assessment": "Routine care pathway for fatigue in an 18-year-old female, as symptoms do not meet criteria for urgent referral or investigation.",
+      "citation": [
+        {
+          "source": "NG12 > Reference > Terms",
+          "page": 85,
+          "chunk_id": "ng12_0085_0613",
+          "excerpt": "Suspected cancer: recognition and referral (NG12)                           \n                                                                                  \n                                        ..."
+        },
+        {
+          "source": "NG12 > Recommendations by Symptom",
+          "page": 47,
+          "chunk_id": "ng12_0047_0308",
+          "excerpt": "Suspected cancer: recognition and referral (NG12)                           \n                                                                                  \n                                        ..."
+        },
+        {
+          "source": "NG12 > Recommendations by Symptom",
+          "page": 52,
+          "chunk_id": "ng12_0052_0350",
+          "excerpt": "Suspected cancer: recognition and referral (NG12)                           \n                                                                                  \n                                        ..."
+        }
+      ]
+    },
+    "confidence": 0.9
+  },
+  {
+    "patient_id": "PT-107",
+    "risk_level": "Urgent Referral",
+    "reasoning": "The patient is a 48-year-old male presenting with persistent hoarseness for 45 days. According to NICE NG12 guidelines, a suspected cancer pathway referral should be considered for laryngeal cancer in individuals aged 45 and over with persistent unexplained hoarseness. The patient's age (48) and symptom (persistent hoarseness) directly meet these criteria, warranting an urgent referral.",
+    "output": {
+      "assessment": "Urgent referral for suspected laryngeal cancer due to persistent and unexplained hoarseness in a patient aged 45 and over.",
+      "citation": [
+        {
+          "source": "NG12 > Recommendations by Symptom > Hoarseness",
+          "page": 51,
+          "chunk_id": "ng12_0010_0001",
+          "excerpt": "Hoarseness (persistent and unexplained), 45 and over Consider a suspected cancer pathway referral [1.8.1]"
+        },
+        {
+          "source": "NG12 > Recommendations by Site > Laryngeal cancer",
+          "page": 24,
+          "chunk_id": "ng12_0005_0001",
+          "excerpt": "1.8.1 Consider a suspected cancer pathway referral for laryngeal cancer in people aged 45 and over with: \u2022 persistent unexplained hoarseness or \u2022 an unexplained lump in the neck. [2015]"
+        }
+      ]
+    },
+    "confidence": 0.9
+  },
+  {
+    "patient_id": "PT-108",
+    "risk_level": "Urgent Referral",
+    "reasoning": "The patient is a 32-year-old female presenting with an unexplained breast lump. According to NG12 guidelines, an urgent suspected cancer pathway referral for breast cancer is indicated for individuals aged 30 and over who have an unexplained breast lump, regardless of the presence of pain. This patient meets the age and symptom criteria for an urgent referral.",
+    "output": {
+      "assessment": "Urgent referral for suspected breast cancer due to unexplained breast lump in a patient aged 30 or over.",
+      "citation": [
+        {
+          "source": "NG12 > 1.4 Breast cancer > 1.4.1",
+          "page": 16,
+          "chunk_id": "ng12_0016_0001",
+          "excerpt": "Refer people using a suspected cancer pathway referral for breast cancer if they are:\n\u2022 aged 30 and over and have an unexplained breast lump with or without pain"
+        }
+      ]
+    },
+    "confidence": 0.7
+  },
+  {
+    "patient_id": "PT-109",
+    "risk_level": "Routine",
+    "reasoning": "The patient is a 45-year-old male presenting with dyspepsia for 7 days. According to the provided NG12 guidelines, specific criteria such as age 55 and over with dyspepsia and weight loss, or dyspepsia with raised platelet count or nausea/vomiting, or upper abdominal pain with weight loss, 55 and over, would trigger an urgent referral or urgent investigation. This patient does not meet any of these criteria. There is no mention of weight loss, raised platelet count, nausea/vomiting, or being 55 and over. Therefore, based on the limited information provided and the absence of red flag symptoms for his age, a routine care pathway is appropriate.",
+    "output": {
+      "assessment": "Routine care pathway for dyspepsia.",
+      "citation": [
+        {
+          "source": "NG12 > Recommendations by Symptom",
+          "page": 41,
+          "chunk_id": "ng12_0041_0256",
+          "excerpt": "Suspected cancer: recognition and referral (NG12)                           \n                                                                                  \n                                        ..."
+        },
+        {
+          "source": "NG12 > Recommendations by Symptom",
+          "page": 67,
+          "chunk_id": "ng12_0067_0473",
+          "excerpt": "upper abdominal                                                             \n                        Oesophageal or   Refer using a suspected cancer pathway   \n      pain or reflux or                 ..."
+        },
+        {
+          "source": "NG12 > Recommendations by Site",
+          "page": 12,
+          "chunk_id": "ng12_0012_0046",
+          "excerpt": "Suspected cancer: recognition and referral (NG12)                           \n                                                                                  \n                                        ..."
+        }
+      ]
+    },
+    "confidence": 0.9
+  },
+  {
+    "patient_id": "PT-110",
+    "risk_level": "Urgent Referral",
+    "reasoning": "The patient is a 60-year-old male presenting with visible haematuria. According to NICE NG12 guidelines, unexplained visible haematuria in individuals aged 45 and over warrants an urgent referral for suspected bladder or renal cancer. The patient's age (60) falls within this age threshold, and the symptom of visible haematuria is a direct trigger for this referral pathway.",
+    "output": {
+      "assessment": "Urgent referral for suspected bladder or renal cancer due to unexplained visible haematuria in a patient aged 45 and over.",
+      "citation": [
+        {
+          "source": "NG12 > Recommendations by Symptom > Haematuria",
+          "page": 58,
+          "chunk_id": "ng12_0058_0001",
+          "excerpt": "Haematuria (visible and unexplained) either without urinary tract infection or that persists or recurs after successful treatment of urinary tract infection, 45 and over. Possible cancer: Bladder or renal. Recommendation: Refer people using a suspected cancer pathway referral [1.6.4] [1.6.6]"
+        },
+        {
+          "source": "NG12 > Recommendations by Site",
+          "page": 21,
+          "chunk_id": "ng12_0021_0001",
+          "excerpt": "\u2022 aged 45 and over and have: \uff0d unexplained visible haematuria without urinary tract infection or \uff0d visible haematuria that persists or recurs after successful treatment of urinary tract infection or"
+        }
+      ]
+    },
+    "confidence": 0.9
+  }
+]

@@ -1,0 +1,34 @@
+# Embedding cache - auto-generated, do not commit
+data/.embedding_cache/
+*.pkl
+*.cache
+
+# Claude Code
+.claude
+
+# Testing & Coverage
+.coverage
+.pytest_cache
+
+# Environment
+.env
+.venv
+
+# Documentation
+docs/
+
+# Generated data (auto-created during ingestion)
+chroma_db/
+data/.embedding_cache/
+data/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
