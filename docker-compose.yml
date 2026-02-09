@@ -10,9 +10,22 @@ services:
     ports:
       - "8000:8000"
     environment:
+      # LLM Provider Selection
+      - LLM_PROVIDER=${LLM_PROVIDER:-openrouter}
+
+      # OpenRouter Configuration (default provider)
       - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
       - OPENROUTER_MODEL=${OPENROUTER_MODEL:-google/gemini-2.5-flash}
       - EMBEDDING_MODEL=${EMBEDDING_MODEL:-google/gemini-embedding-001}
+
+      # Vertex AI Configuration (alternative provider)
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+      - GOOGLE_CLOUD_PROJECT=${GOOGLE_CLOUD_PROJECT}
+      - GOOGLE_CLOUD_LOCATION=${GOOGLE_CLOUD_LOCATION:-us-central1}
+      - VERTEX_AI_MODEL=${VERTEX_AI_MODEL:-gemini-2.5-flash}
+      - VERTEX_AI_EMBEDDING_MODEL=${VERTEX_AI_EMBEDDING_MODEL:-gemini-embedding-001}
+
+      # ChromaDB Configuration
       - CHROMA_PERSIST_DIR=/app/chroma_db
       - CHROMA_COLLECTION_NAME=${CHROMA_COLLECTION_NAME:-ng12_guidelines}
       - PATIENTS_FILE=/app/data/patients.json

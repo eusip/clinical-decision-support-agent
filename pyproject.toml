@@ -14,8 +14,10 @@ fastapi = "^0.115.0"
 uvicorn = {extras = ["standard"], version = "^0.34.0"}
 python-multipart = "^0.0.20"
 
-# LLM Provider (OpenRouter)
+# LLM Providers (OpenRouter + Vertex AI)
 requests = "^2.32.0"
+google-genai = "^1.0.0"
+google-auth = "^2.0.0"
 
 # Vector Database
 chromadb = "^0.6.0"

@@ -1,10 +1,18 @@
 """Configuration settings management."""
 
+from enum import Enum
 from functools import lru_cache
 from pathlib import Path
 from typing import List, Optional
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class LLMProvider(str, Enum):
+    """Supported LLM providers."""
+
+    OPENROUTER = "openrouter"
+    VERTEX_AI = "vertexai"
 
 
 class Settings(BaseSettings):
@@ -16,10 +24,20 @@ class Settings(BaseSettings):
         case_sensitive=False,
     )
 
+    # LLM Provider Selection
+    llm_provider: LLMProvider = LLMProvider.OPENROUTER
+
     # OpenRouter API Configuration
-    openrouter_api_key: str
+    openrouter_api_key: Optional[str] = None
     openrouter_model: str = "google/gemini-2.5-flash"
     embedding_model: str = "google/gemini-embedding-001"
+
+    # Vertex AI Configuration
+    google_api_key: Optional[str] = None
+    google_cloud_project: Optional[str] = None
+    google_cloud_location: str = "us-central1"
+    vertex_ai_model: str = "gemini-2.5-flash"
+    vertex_ai_embedding_model: str = "gemini-embedding-001"
 
     # Vector Store Configuration
     chroma_persist_dir: str = "./chroma_db"
